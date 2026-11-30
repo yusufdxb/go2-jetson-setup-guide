@@ -233,7 +233,7 @@ Press `Ctrl+C` in both terminals to stop.
 
 ---
 
-## What ROS 2 Alone Does NOT Do
+## What ROS 2 Alone Does Not Do
 
 Installing ROS 2 gets you the middleware and tooling. It does **not** automatically make GO2 robot topics appear. After this guide, running `ros2 topic list` will show only the default topics (`/parameter_events`, `/rosout`) unless you have nodes publishing data.
 

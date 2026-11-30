@@ -130,7 +130,7 @@ This guide does not cover mechanical mounting in detail since every setup is dif
 - Route the Ethernet cable through the GO2's existing cable channels if possible.
 - Keep the Jetson's heatsink/fan unobstructed -- it needs airflow.
 - Secure all cables with zip ties or cable clips. The GO2 moves violently and loose cables will disconnect or snag.
-- Flash and fully configure the Jetson **before** mounting it on the robot. Accessing recovery mode buttons is much harder once it is inside the dog.
+- Flash and fully configure the Jetson **before** mounting it on the robot. Accessing recovery mode buttons is much harder once it is inside the robot.
 
 ---
 
