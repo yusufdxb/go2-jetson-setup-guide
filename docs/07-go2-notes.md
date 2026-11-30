@@ -17,7 +17,7 @@ Key facts:
 - **Main board IP:** `192.168.123.161` (this is standard across GO2 units)
 - The main board runs internal services on various ports for motor control,
   sensor data, and state reporting
-- **DO NOT change any IPs on the GO2 main board.** Doing so can break internal
+- **Do not change any IPs on the GO2 main board.** Doing so can break internal
   communication between the robot's subsystems.
 
 Your Jetson connects to this network and talks to the main board as a peer on

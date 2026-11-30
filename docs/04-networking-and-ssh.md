@@ -12,7 +12,7 @@ This guide covers how three devices talk to each other on the Unitree GO2's inte
 
 All three devices sit on the same `192.168.123.x` subnet. This is the GO2's internal network -- the GO2 uses it for all its onboard communication.
 
-> **Warning:** Do NOT change the GO2's IP addresses. They are hardcoded in Unitree's firmware. Changing them can break the robot's internal communication.
+> **Warning:** Do not change the GO2's IP addresses. They are hardcoded in Unitree's firmware. Changing them can break the robot's internal communication.
 
 ---
 
