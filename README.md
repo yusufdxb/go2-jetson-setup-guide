@@ -27,6 +27,8 @@ This guide targets one specific, tested configuration. Other combinations may wo
 | **GO2 model** | EDU (tested) | PRO may work, see [docs/07-go2-notes.md](docs/07-go2-notes.md) |
 | **Host laptop** | Ubuntu 22.04 recommended | Ubuntu 20.04 also works for flashing |
 
+**Using ROS 2 Jazzy on an Ubuntu 24.04 computer?** The [`pr/native-jazzy` branch of unitree_ros2](https://github.com/yusufdxb/unitree_ros2/tree/pr/native-jazzy) builds natively there and has received telemetry from a real GO2 EDU. The Jetson in this guide runs Ubuntu 22.04, so keep using Humble on it.
+
 **If you are using JetPack 5.x:** JetPack 5.x supports Orin modules (from 5.0.2+) and runs Ubuntu 20.04. On Ubuntu 20.04, ROS 2 Humble binaries are not available from apt; you would need ROS 2 Galactic or build Humble from source. This guide does not cover the JetPack 5.x path. Upgrading to JetPack 6.x is strongly recommended for new setups.
 
 ---
